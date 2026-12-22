@@ -1,0 +1,12 @@
+{
+  "display_name": "API 管理器",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "jxgzh",
+  "version": "1.0.0",
+  "homePage": "https://github.com/jxgzh/st-api-manager",
+  "auto_update": true
+}
